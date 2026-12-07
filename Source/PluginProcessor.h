@@ -35,11 +35,12 @@ public:
 
 private:
     std::atomic<float> *pModel, *pDecay, *pTension, *pBright, *pBoingy, *pDrive,
-                       *pEq1Gain, *pEq1Freq, *pEq1Width, *pEq2Gain, *pEq2Freq, *pEq2Width,
-                       *pDry, *pWet, *pWidth, *pPan;
+                       *pEq1Gain, *pEq1Freq, *pEq1Width, *pEq2Gain, *pEq2Freq, *pEq2Width, *pEq3Gain, *pEq3Freq, *pEq3Width,
+                       *pDry, *pWet, *pWidth, *pPan,
+                       *pLabMod, *pLabDiff, *pLabLow, *pLabHF, *pLabCoup, *pLabSpread, *pLabEarly, *pLabDrive;
 
     spr::SpringReverb reverb;
-    std::array<spr::Biquad, 2> eq1, eq2;
+    std::array<spr::Biquad, 2> eq1, eq2, eq3;
     int lastModel = -1;
     double fs = 44100.0;
     int maxBlock = 512;

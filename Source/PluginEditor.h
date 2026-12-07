@@ -19,7 +19,7 @@ private:
         juce::Label label;
         std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> att;
     };
-    std::array<Knob, 15> knobs;
+    std::array<Knob, 26> knobs;
     std::array<juce::TextButton, 4> modelButtons;
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (CoilEditor)
